@@ -1,0 +1,5 @@
+# Python junk
+__pycache__/
+*.py[cod]
+.vscode/
+subdomains.txt
